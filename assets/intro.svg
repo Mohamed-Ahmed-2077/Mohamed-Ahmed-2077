@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 56" width="820" height="56" role="img" aria-labelledby="intro">
+  <title id="intro">Machine Learning • Data Analysis • Competitive Programming</title>
+  <style>
+    #type { animation: reveal 2.3s steps(57, end) both }
+    @keyframes reveal { from {width:0} to {width:704px} }
+    @media (prefers-reduced-motion: reduce) { #type { animation:none } }
+  </style>
+  <defs><clipPath id="line"><rect id="type" x="58" y="0" width="704" height="56"/></clipPath></defs>
+  <rect width="820" height="56" rx="10" fill="#08172c"/>
+  <g clip-path="url(#line)" font-family="DejaVu Sans Mono,monospace" font-size="20">
+    <text x="410" y="35" fill="#c7eaff" text-anchor="middle" textLength="686" lengthAdjust="spacingAndGlyphs">Machine Learning <tspan fill="#37d8f1">•</tspan> Data Analysis <tspan fill="#37d8f1">•</tspan> Competitive Programming</text>
+  </g>
+</svg>
